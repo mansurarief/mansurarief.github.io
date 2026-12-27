@@ -156,6 +156,18 @@
   category: 4
   year: 2026
 
+- tag: 'Mike Timmerman, <u>Mansur Arief</u>, Jiachen Li, Mykel J. Kochenderfer, David F. Isele. “Importance Sampling Guided Policy Training.” <i>U.S. Patent Application, US 2025/0340212 A1, 2025</i>.'
+  link: 'https://patents.google.com/patent/US20250340212A1/en'
+  selected: false
+  category: 1
+  year: 2025
+
+- tag: '<u>Mansur Arief</u>, Ji Eun Kim, Shashank Shekhar, Mohammad Sadegh Norouzzadeh, Ding Zhao. “Methods and Systems of Generating Images Utilizing Machine Learning and Existing Images with Disentangled Content and Style Encoding.” <i>U.S. Patent Application, US 2024/0112448 A1, 2024</i>.'
+  link: 'https://patents.google.com/patent/US20240112448A1/en'
+  selected: false
+  category: 2
+  year: 2024
+
 - tag: 'Bernard Lange, Anil Yildiz, <u>Mansur Arief</u>, Shehryar Khattak, Mykel Kochenderfer, Georgios Georgakis. “General-Purpose Robotic Navigation via LVLM-Orchestrated Perception, Reasoning, and Acting.” <i>arXiv preprint</i>.'
   link: 'https://arxiv.org/abs/2506.17462'
   selected: false
