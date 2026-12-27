@@ -25,7 +25,7 @@
   category: 3
   year: 2026
 
-- tag: 'Sulyman Iyanda, <u>Mansur Arief</u>. “Learned Control Variates for Rare Grid-Outage Estimation at EV Charging Stations.” <i>International Conference on Smart Grid and Smart Cities (ICSGSC), 2026 (to appear)</i>.'
+- tag: 'Sulyman Iyanda, <u>Mansur Arief</u>. “Learned Control Variates for Rare Grid-Outage Estimation at Electric Vehicle Charging Stations.” <i>International Conference on Smart Grid and Smart Cities (ICSGSC), 2026 (to appear)</i>.'
   link: 'https://arxiv.org/abs/2610.27159'
   selected: false
   category: 3
@@ -73,7 +73,7 @@
   year: 2026
 
 - tag: 'Jonas Kloeckner, <u>Mansur Arief</u>, Sofia Mantilla Salas, Jef Caers. “Beyond Grade and Tonnage: AI-Based Planning Considering Resource Economics and Sustainability.” <i>SSRN preprint</i>.'
-  link: 'https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6916599'
+  link: 'https://doi.org/10.2139/ssrn.7116737'
   selected: false
   category: 3
   year: 2026
@@ -229,7 +229,7 @@
   category: 4
   year: 2024
 
-- tag: 'Irfan, AA, Nur Ahmad Khatim, <u>Mansur Arief</u>. "Using LLM for Real-Time Transcription and Summarization of Doctor-Patient Interactions into ePuskesmas in Indonesia." <i>IMMAN 2024</i>.'
+- tag: 'Khatim, Nur Ahmad, Ahmad Azmul Asmar Irfan, <u>Mansur Arief</u>. "Using LLM for Real-Time Transcription and Summarization of Doctor-Patient Interactions into ePuskesmas in Indonesia: A Proof-of-Concept Study." <i>IMMAN 2024</i>.'
   link: 'https://arxiv.org/abs/2409.17054'
   selected: false
   category: 3
@@ -241,7 +241,7 @@
   category: 3
   year: 2024
 
-- tag: 'Khatim, Nur A., Azmul A Irfan, Amaliya M Hayah, <u>Mansur Arief</u>. "Toward an Integrated Decision Making Framework for Optimized Stroke Diagnosis with DSA and Treatment under Uncertainty." <i>IMIP 2024</i>.'
+- tag: 'Khatim, Nur A., Ahmad Azmul Asmar Irfan, Amaliya Mata’ul Hayah, <u>Mansur Arief</u>. "Toward an Integrated Decision-Making Framework for Optimized Stroke Diagnosis with DSA and Treatment under Uncertainty." <i>IMIP 2024</i>.'
   link: 'https://dl.acm.org/doi/abs/10.1145/3669828.3669835'
   selected: false
   category: 4
@@ -251,7 +251,7 @@
   link: 'https://arxiv.org/abs/2309.08851'
   selected: false
   category: 2
-  year: 2024
+  year: 2023
 
 - tag: '<u>Arief, Mansur</u>, Mike Timmerman, Jiachen Li, David Isele, Mykel Kochenderfer. “Importance Sampling-Guided Meta-Training for Intelligent Agents in Highly Interactive Environments.” <i>IEEE Robotics and Automation Letters, 10(2): 1098-1105, 2025</i>.'
   link: 'https://ieeexplore.ieee.org/abstract/document/10803069'
@@ -283,7 +283,7 @@
   category: 3
   year: 2022
 
-- tag: 'Ding, Wenhao, Chejian Xu, <u>Mansur Arief</u>, Haohong Lin, Bo Li, Ding Zhao. "A Survey on Safety-Critical Driving Scenario Generation—A Methodological Perspective." <i>T-ITS, 2023</i>.'
+- tag: 'Ding, Wenhao, Chejian Xu, <u>Mansur Arief</u>, Haohong Lin, Bo Li, Ding Zhao. "A Survey on Safety-Critical Driving Scenario Generation—A Methodological Perspective." <i>T-ITS, 24(7): 6971-6988, 2023</i>.'
   link: https://ieeexplore.ieee.org/abstract/document/10089194
   selected: false
   category: 1
@@ -296,19 +296,19 @@
   category: 1
   year: 2023
 
-- tag: 'Abdussyukur, Hafizh, Mahmud Dwi Sulistiyo, Ema Rachmawati, <u>Mansur Arief</u>, Gamma Kosala. "Semantic Segmentation for Identifying Road Surface Damages Using Lightweight Encoder-Decoder Network." <i>ICACNIS, 2022</i>.'
+- tag: 'Abdussyukur, Hafizh, Mahmud Dwi Sulistiyo, Ema Rachmawati, <u>Mansur Arief</u>, Gamma Kosala, Adiwijaya. "Semantic Segmentation for Identifying Road Surface Damages Using Lightweight Encoder-Decoder Network." <i>ICACNIS, 2022</i>.'
   link: 'https://ieeexplore.ieee.org/abstract/document/10056030'
   selected: false
   category: 2
   year: 2022    
 
-- tag: 'Ziyad, Muhammad, Kenrick Tjandra, Mushonnifun Faiz Sugihartanto, <u>Mansur Arief</u>. "An Optimized and Safety-aware Maintenance Framework: A Case Study on Aircraft Engine." <i>ITSC, 2022</i>.'
+- tag: 'Ziyad, Muhammad, Kenrick Tjandra, Zulvah, Mushonnifun Faiz Sugihartanto, <u>Mansur Arief</u>. "An Optimized and Safety-aware Maintenance Framework: A Case Study on Aircraft Engine." <i>ITSC, 2022</i>.'
   link: https://ieeexplore.ieee.org/abstract/document/9922187
   selected: false
   category: 4
   year: 2022
 
-- tag: '<u>Arief, Mansur</u>, Yuanlu Bai, Wenhao Ding, Shengyi He, Zhiyuan Huang, Henry Lam, and Ding Zhao. "Certifiable Deep Importance Sampling for Rare-Event Simulation of Black-Box Systems." <i>Operations Research, 2026</i>.'
+- tag: '<u>Arief, Mansur</u>, Yuanlu Bai, Wenhao Ding, Shengyi He, Zhiyuan Huang, Henry Lam, and Ding Zhao. "Certifiable Deep Importance Sampling for Rare-Event Simulation of Black Box Systems." <i>Operations Research, 74(6): 3246-3268, 2026</i>.'
   link: 'https://doi.org/10.1287/opre.2021.0699'
   selected: true
   category: 1
@@ -320,23 +320,23 @@
   category: 1
   year: 2022
 
-- tag: '<u>Arief, Mansur</u>, Zhiyuan Huang, Guru Koushik Senthil Kumar, Yuanlu Bai, Shengyi He, Wenhao Ding, Henry Lam, and Ding Zhao. "Deep Probabilistic Accelerated Evaluation: A Certifiable Rare-Event Simulation Methodology for Black-Box Autonomy. "<i>AISTATS, 2021</i>.'
+- tag: '<u>Arief, Mansur</u>, Zhiyuan Huang, Guru Koushik Senthil Kumar, Yuanlu Bai, Shengyi He, Wenhao Ding, Henry Lam, and Ding Zhao. "Deep Probabilistic Accelerated Evaluation: A Robust Certifiable Rare-Event Simulation Methodology for Black-Box Safety-Critical Systems." <i>AISTATS, 2021</i>.'
   link: 'https://proceedings.mlr.press/v130/arief21a/arief21a.pdf'
   selected: false
   category: 1
   year: 2021
 
-- tag: 'Arief, Hasan Asy’ari, <u>Mansur Arief</u>, Guilin Zhang, Zuxin Liu, Manoj Bhat, Ulf Geir Indahl, Håvard Tveite, and Ding Zhao. "SAnE: Smart Annotation and Evaluation Tools for Point Cloud Data." <i>IEEE Access, 2020</i>.'
+- tag: 'Arief, Hasan Asy’ari, <u>Mansur Arief</u>, Guilin Zhang, Zuxin Liu, Manoj Bhat, Ulf Geir Indahl, Håvard Tveite, and Ding Zhao. "SAnE: Smart Annotation and Evaluation Tools for Point Cloud Data." <i>IEEE Access, 8: 131848-131858, 2020</i>.'
   link: 'https://ieeexplore.ieee.org/iel7/6287639/8948470/09143095.pdf' 
   selected: false
   category: 2
   year: 2020
 
-- tag: 'Chen, Rui, <u>Mansur Arief</u>, Weiyang Zhang, and Ding Zhao. "How to Evaluate Proving Grounds for Self-Driving? A Quantitative Approach." <i>T-ITS, 2020</i>.'
+- tag: 'Chen, Rui, <u>Mansur Arief</u>, Weiyang Zhang, and Ding Zhao. "How to Evaluate Proving Grounds for Self-Driving? A Quantitative Approach." <i>T-ITS, 22(9): 5737-5748, 2021</i>.'
   link: 'https://ieeexplore.ieee.org/document/9094370'
   selected: false
   category: 1
-  year: 2020
+  year: 2021
 
 - tag: 'Huang, Zhiyuan, <u>Mansur Arief</u>, Henry Lam, and Ding Zhao. "Evaluation Uncertainty in Data-Driven Self-Driving Testing." <i>ITSC, 2019</i>.'
   link: 'https://ieeexplore.ieee.org/abstract/document/8917406'
@@ -368,7 +368,7 @@
   category: 4
   year: 2018  
 
-- tag: 'Pujawan, Nyoman, <u>Mansur Arief</u>, Benny Tjahjono, and Duangpun Kritchanchai. "An Integrated Shipment Planning and Storage Capacity Decision under Uncertainty." <i>International Journal of Physical Distribution & Logistics Management (IJPDLM), 2015</i>.'
+- tag: 'Pujawan, Nyoman, <u>Mansur Arief</u>, Benny Tjahjono, and Duangpun Kritchanchai. "An Integrated Shipment Planning and Storage Capacity Decision under Uncertainty: A Simulation Study." <i>International Journal of Physical Distribution & Logistics Management (IJPDLM), 45(9/10): 913-937, 2015</i>.'
   link: 'https://www.emerald.com/insight/content/doi/10.1108/IJPDLM-08-2014-0198/full/html'
   selected: false
   category: 4
