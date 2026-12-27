@@ -34,6 +34,9 @@
     - date: 2026-11-25
       content: "Our paper Learning-Based Rare-Event Estimators for Safe EV Chargers Planning under Cascading Outages, with Sulyman Iyanda, Grisdy Mahardikana, Houssem Eddine Bouslimane, and Yan Akhra, is accepted at the International Conference on Smart Grid and Smart Cities (ICSGSC 2026)."
 
+    - date: 2026-11-21
+      content: "I gave a keynote at the Indonesia Software Developer Conference (IDSW 2026) in Jakarta, Indonesia, held on 21 to 22 November."
+
     - date: 2026-11-17
       content: "New preprint led by Ghibran Fathoni Belva: [JEPTERA: A Platform Agnostic JEPA-Assisted Model Predictive Planner for Urban UAV Navigation](https://arxiv.org/abs/2611.20593)."
 
@@ -100,11 +103,26 @@
     - date: 2026-06-29
       content: "New preprint with SISL colleagues, [Simplifying Flow Matching Transformations with Low-Rank Mixture Models](https://arxiv.org/abs/2606.29724), accepted at CoDIT 2026."
 
+    - date: 2026-06-17
+      content: "I gave a guest lecture on Trustworthy AI for Resilient Supply Chains at Airlangga University, Surabaya, Indonesia."
+
     - date: 2026-06-06
       content: "[Optimizing the Financial and Service Performance of Distressed BRT Systems in Makassar City](https://doi.org/10.48084/etasr.17679), with Muhammad Rusman, Andry Yusdi, and Dwi Handayani, is published in Engineering, Technology & Applied Science Research."
 
+    - date: 2026-05-19
+      content: "I gave an invited talk on an explainable AI framework to the General Authority for Defense Development (GADD) at JISR 3 in Riyadh, Saudi Arabia."
+
+    - date: 2026-05-13
+      content: "I gave a guest lecture on Ensuring Safe and Reliable AI Systems Through Verification and Validation at Binus University @ Semarang, Indonesia."
+
+    - date: 2026-05-04
+      content: "I gave an invited talk on Trustworthy AI for Resilient Supply Chains at the Workshop on Sustainable Supply Chains for Manufacturing and Agro-Industry in the Era of 5.0, organized by CESI (France) and IPB University (Indonesia)."
+
     - date: 2026-04-16
       content: "Excited to share our new paper [Deepbullwhip: An Open-Source Simulation and Benchmarking for Multi-Echelon Bullwhip Analyses](https://arxiv.org/abs/2604.13478)! DeepBullwhip is available on [PyPI](https://pypi.org/project/deepbullwhip/) for easy installation. Read more on the [blog post](https://ai-vnv.kfupm.io/blog/catalyzing-supply-chain-research-with-deepbullwhip/)."
+
+    - date: 2026-04-02
+      content: "I was a seminar speaker at KFUPM on Scalable Verification and Validation for AI Systems. Read more on the [blog post](https://ai-vnv.kfupm.io/blog/why-ai-needs-scalable-vnv/)."
 
     - date: 2026-03-10
       content: Excited to be joining both the [IRC Smart Mobility and Logistics (IRC-SML)](https://ri.kfupm.edu.sa/irc-sml) and the [KFUPM-SDAIA Joint Research Center in AI (JRC-AI)](https://ri.kfupm.edu.sa/jrcai) as a scholar.
@@ -114,6 +132,9 @@
 
     - date: 2026-03-03
       content: One paper on validation of decision-making systems for energy transition minerals supply chains is accepted for presentation at [ICRS 2026](https://icrsconf.com/icrs_2026.html). ArXiv TBA.
+
+    - date: 2026-02-17
+      content: "I gave an invited talk for the ISE Student Club at KFUPM on Practical Challenges and Opportunities of Systems Verification and Validation for AI Safety. See the [slides](https://ai-vnv.kfupm.io/pdfs/2026-ISE-Club-VnV-for-AI-Safety.pdf) and the [blog post](https://ai-vnv.kfupm.io/blog/why-ai-breaks-what-ise-can-do/)."
 
     - date: 2026-01-05
       content: Happy to teach [Engineering Statistics (ISE315)](https://ise315.kfupm.io) at KFUPM. Teaching tools and materials incorporating AI safety and engineering verification and validation problems will be made to public at the course website soon.
