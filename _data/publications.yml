@@ -2,7 +2,7 @@
   link: 'https://github.com/ai-vnv/FedHetX'
   selected: false
   category: 4
-  year: 2026
+  year: 2027
 
 - tag: 'Ali Akarma, Gohar Ali, Toqeer Ali Syed, Salman Jan, <u>Mansur Arief</u>. “Execution-Bound Authorization for Delegated AI Agents.” <i>International Conference on Information Security and Cryptology (ICISC), 2026 (to appear)</i>.'
   link: 'https://arxiv.org/abs/2612.00103'
@@ -13,12 +13,12 @@
 - tag: 'Nur Ahmad Khatim, Azmul A. Irfan, <u>Mansur Arief</u>. “Causally Validated yet Not Preserved Under Retraining: Clinician-Annotated Sparse Autoencoder Features for Knee Osteoarthritis Grading.” <i>Advances in Bioengineering and Biomedical Intelligent Systems Conference (BioBIS), 2027 (abstract, to appear)</i>.'
   selected: false
   category: 4
-  year: 2026
+  year: 2027
 
 - tag: 'Azmul A. Irfan, Nur Ahmad Khatim, Ahmad Alfan Alfian Irfan, <u>Mansur Arief</u>. “KOAnformal: Conformal Prediction as a Differential Diagnosis for Clinician-Integrated Knee Osteoarthritis Grading.” <i>Advances in Bioengineering and Biomedical Intelligent Systems Conference (BioBIS), 2027 (abstract, to appear)</i>.'
   selected: false
   category: 4
-  year: 2026
+  year: 2027
 
 - tag: 'Hafiz Muhammad Yasir Naeem, Mahmoud Elkholy, <u>Mansur Arief</u>, Hasan Masrur. “AI-Assisted Regenerative Braking for Energy Optimization and Sustainable Operation of Electric Vehicles.” <i>IEEE Sustainable Energy and Industry Conference (SUSTAIN), 2026 (to appear)</i>.'
   selected: false
@@ -112,7 +112,7 @@
   link: 'https://arxiv.org/abs/2607.17686'
   selected: false
   category: 1
-  year: 2026
+  year: 2027
 
 - tag: 'Riya Kinnarkar, <u>Mansur Arief</u>, Yan Pratama Akhra, Dino Arla. “Comparing Socially-Equitable Renewable Energy Budget Allocation MDP Policies in Mature and Emerging Economies.” <i>IEEE International Conference on Industrial Engineering and Engineering Management (IEEM), 2026 (to appear)</i>.'
   link: 'https://arxiv.org/abs/2607.10201'
@@ -154,7 +154,7 @@
   link: 'https://arxiv.org/abs/2602.07924'
   selected: true
   category: 4
-  year: 2026
+  year: 2027
 
 - tag: 'Mike Timmerman, <u>Mansur Arief</u>, Jiachen Li, Mykel J. Kochenderfer, David F. Isele. “Importance Sampling Guided Policy Training.” <i>U.S. Patent Application, US 2025/0340212 A1, 2025</i>.'
   link: 'https://patents.google.com/patent/US20250340212A1/en'
