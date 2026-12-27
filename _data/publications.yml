@@ -66,8 +66,8 @@
   category: 3
   year: 2026
 
-- tag: 'Anna C. Edmonds, <u>Mansur Arief</u>, Robert J. Moss, Mykel J. Kochenderfer, Jef Caers. “Optimizing Lithium Production Decisions under Geological, Demand, and Pricing Uncertainties: A POMDP Framework for Multi-Objective Decision Making.” <i>arXiv preprint</i>.'
-  link: 'https://arxiv.org/abs/2606.18598'
+- tag: 'Anna C. Edmonds, Robert J. Moss, <u>Mansur Arief</u>, Mykel J. Kochenderfer, Jef Caers. “Optimizing Lithium Production Decisions under Geological, Demand, and Pricing Uncertainties: A POMDP Framework for Multi-Objective Decision Making.” <i>Environmental Research: Energy, 2026 (to appear)</i>.'
+  link: 'https://doi.org/10.1088/2753-3751/aed1e4'
   selected: false
   category: 3
   year: 2026
