@@ -1,3 +1,30 @@
+- tag: 'Adeel Ahmad†, Ali Akarma†, <u>Mansur Arief</u>. “Federated Explanations Are a Meta-Analysis: Separating Signal from Noise in Client Disagreement.” <i>AAAI Conference on Artificial Intelligence (AAAI-27), 2027 (to appear)</i>. (†equal contribution)'
+  link: 'https://github.com/ai-vnv/FedHetX'
+  selected: false
+  category: 4
+  year: 2026
+
+- tag: 'Ali Akarma, Gohar Ali, Toqeer Ali Syed, Salman Jan, <u>Mansur Arief</u>. “Execution-Bound Authorization for Delegated AI Agents.” <i>International Conference on Information Security and Cryptology (ICISC), 2026 (to appear)</i>.'
+  link: 'https://arxiv.org/abs/2612.00103'
+  selected: false
+  category: 1
+  year: 2026
+
+- tag: 'Nur Ahmad Khatim, Azmul A. Irfan, <u>Mansur Arief</u>. “Causally Validated yet Not Preserved Under Retraining: Clinician-Annotated Sparse Autoencoder Features for Knee Osteoarthritis Grading.” <i>Advances in Bioengineering and Biomedical Intelligent Systems Conference (BioBIS), 2027 (abstract, to appear)</i>.'
+  selected: false
+  category: 4
+  year: 2026
+
+- tag: 'Azmul A. Irfan, Nur Ahmad Khatim, Ahmad Alfan Alfian Irfan, <u>Mansur Arief</u>. “KOAnformal: Conformal Prediction as a Differential Diagnosis for Clinician-Integrated Knee Osteoarthritis Grading.” <i>Advances in Bioengineering and Biomedical Intelligent Systems Conference (BioBIS), 2027 (abstract, to appear)</i>.'
+  selected: false
+  category: 4
+  year: 2026
+
+- tag: 'Hafiz Muhammad Yasir Naeem, Mahmoud Elkholy, <u>Mansur Arief</u>, Hasan Masrur. “AI-Assisted Regenerative Braking for Energy Optimization and Sustainable Operation of Electric Vehicles.” <i>IEEE Sustainable Energy and Industry Conference (SUSTAIN), 2026 (to appear)</i>.'
+  selected: false
+  category: 3
+  year: 2026
+
 - tag: 'Sulyman Iyanda, <u>Mansur Arief</u>. “Learned Control Variates for Rare Grid-Outage Estimation at EV Charging Stations.” <i>International Conference on Smart Grid and Smart Cities (ICSGSC), 2026 (to appear)</i>.'
   link: 'https://arxiv.org/abs/2610.27159'
   selected: false
@@ -34,7 +61,7 @@
   category: 1
   year: 2026
 
-- tag: '<u>Mansur Arief</u>, Sulyman Iyanda, Grisdy Mahardikana, Houssem Eddine Bouslimane, Yan Akhra. “Learning-Based Rare-Event Estimators for Safe EV Chargers Planning under Cascading Outages.” <i>Under review</i>.'
+- tag: '<u>Mansur Arief</u>, Sulyman Iyanda, Grisdy Mahardikana, Houssem Eddine Bouslimane, Yan Akhra. “Learning-Based Rare-Event Estimators for Safe EV Chargers Planning under Cascading Outages.” <i>International Conference on Smart Grid and Smart Cities (ICSGSC), 2026 (to appear)</i>.'
   selected: false
   category: 3
   year: 2026
@@ -123,7 +150,7 @@
   category: 4
   year: 2026
 
-- tag: 'Nur Ahmad Khatim, <u>Mansur Arief</u>. “Optimized Human-Robot Co-Dispatch Planning for Petro-Site Surveillance under Varying Criticalities.” <i>arXiv preprint</i>.'
+- tag: 'Nur Ahmad Khatim, <u>Mansur Arief</u>. “Optimized Human-Robot Co-Dispatch Planning for Petro-Site Surveillance under Varying Criticalities.” <i>International Conference on Electronics, Information, and Communication (ICEIC), 2027 (to appear)</i>.'
   link: 'https://arxiv.org/abs/2602.07924'
   selected: true
   category: 4
@@ -232,7 +259,7 @@
   category: 1
   year: 2025
   
-- tag: '<u>Arief, Mansur</u>, Yan Akhra, Iwan Vanany. "A Robust and Efficient Optimization Model for Electric Vehicle Charging Stations in Developing Countries under Electricity Uncertainty." <i>IEEE International Conference on Industrial Engineering and Engineering Management (IEEM), 2026 (to appear)</i>. <b>Outstanding Paper Award</b>.'
+- tag: 'Yan Akhra, Iwan Vanany, <u>Mansur Arief</u>. “A Robust Electric Vehicle Charging Station Optimization Under Rare Event Disruptions.” <i>IEEE International Conference on Industrial Engineering and Engineering Management (IEEM), 2026 (to appear)</i>. <b>Outstanding Paper Award</b>.'
   link: 'https://arxiv.org/abs/2307.05470'
   selected: false
   category: 3
